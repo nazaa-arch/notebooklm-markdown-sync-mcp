@@ -1,5 +1,7 @@
 # notebooklm-markdown-sync-mcp
 
+[![CI](https://github.com/nazaa-arch/notebooklm-markdown-sync-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/notebooklm-markdown-sync-mcp/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Server **Model Context Protocol (MCP)** dan CLI untuk menyinkronkan catatan riset, transkrip *Audio Overview*, serta grafik sitasi dari **NotebookLM** ke file **Markdown / MDX** terstruktur bagi repositori Git maupun web **Next.js**.
 
 ## Fitur Utama
